@@ -2,7 +2,7 @@ import random
 import os
 
 # Lista dei partecipanti
-partecipanti = ["Daniele", "Paolo", "Marco", "Pasquale", "Robert", "Federico", "Sara", "Vincenco C.", "Donatella", "Vincenzo P.", "Lorenzo", "Marcello"]
+partecipanti = [#INSERIRE NOMI IN LISTA]
 
 #Funzione estrazione e non ripetizione del nome estratto
 def assegna_secret_santa(nomi):
